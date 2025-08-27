@@ -1,0 +1,101 @@
+*{
+    box-sizing: border-box;
+    background-color:wheat;
+}
+.heading{
+    font-size: 3rem;
+    color: rgb(102, 102, 4);
+}
+.ins{
+    font-size: 1.5rem;
+}
+.items{
+    display: grid;
+    grid-template-columns: 300px 150px 150px;
+    font-size: 28px;
+}
+.text{
+    flex-grow: 1;
+    white-space: wrap;
+}
+.cross{
+    width: 32px;
+    height: 32px;
+    margin-left: 1rem;
+    position: relative;
+}
+.cross:hover {
+  opacity: 1;
+}
+
+.cross:before,
+.cross:after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  content: ' ';
+  height: 20px;
+  width: 2px;
+  background-color: red;
+}
+.cross::before{
+    transform:translate(-50%,-50%) rotateZ(45deg);
+}
+.cross::after{
+    transform:translate(-50%,-50%) rotateZ(-45deg);
+}
+.dt{
+    font-size: 20px;
+    padding: 1.5px;
+}
+.add{
+    background-color: green;
+    color: white;
+    font-size: 20px;
+    padding: 3px;
+}
+button{
+    width: 150px;
+    cursor: pointer;
+}
+.clr{
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    padding: 3px;
+}
+.input{
+    font-size: 20px;
+    padding: 3px;
+}
+.items{
+    margin-left: 0.5rem;
+    font-size: 20px;
+}
+.par{
+    margin-left: 1rem;
+}
+.date{
+    margin-left: 1rem;
+}
+.subHeading{
+    margin-top: 10px;
+    display: flex;
+}
+.subHeadingName{
+    font-size: 1.5rem;
+    margin-left: 5rem;
+}
+.subHeadingDate{
+    font-size: 1.5rem;
+    margin-left: 13rem;
+}
+.sortButton{
+    border: none;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-left: 6rem;
+}
+.sortButtonGreen{
+    color: green;
+}
